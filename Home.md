@@ -2,7 +2,7 @@ Welcome to the hesim wiki!
 
 For now, this is just a task list.
 
-- [ ] Occasionally a sampled time = 0 with IndivCtstm. Why?
+- [ ] Occasionally a sampled time_stop = 0 with IndivCtstm function $sim_disease(). Why?
 - [ ] Add errors to get_input_data_id_vars in input_data.R
 - [X] Fix indexing for IndivCtstmTrans$hazard() and IndivCtstmTrans$cumhazard().
 - [X] Correct nmb_summary() in cea.R
